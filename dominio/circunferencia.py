@@ -1,7 +1,7 @@
 import math
 
-from color import Color
-from figurageometrica import FiguraGeometrica
+from dominio.color import Color
+from dominio.figurageometrica import FiguraGeometrica
 
 
 class Circunferencia(FiguraGeometrica, Color):

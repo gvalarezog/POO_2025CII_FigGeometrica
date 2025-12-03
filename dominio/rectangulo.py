@@ -1,5 +1,5 @@
-from color import Color
-from figurageometrica import FiguraGeometrica
+from dominio.color import Color
+from dominio.figurageometrica import FiguraGeometrica
 
 
 class Rectangulo(FiguraGeometrica, Color):
@@ -10,8 +10,8 @@ class Rectangulo(FiguraGeometrica, Color):
         FiguraGeometrica.__init__(self, ancho=ancho, alto=alto)
         Color.__init__(self, color=color)
 
-    # def area(self):
-    #     return self._ancho * self._alto
+    def area(self):
+        return self._ancho * self._alto
 
     def perimetro(self):
         return 2 * (self._ancho + self._alto)

@@ -1,6 +1,6 @@
 
-from color import Color
-from figurageometrica import FiguraGeometrica
+from dominio.color import Color
+from dominio.figurageometrica import FiguraGeometrica
 
 class Cuadrado(FiguraGeometrica, Color):
     '''
@@ -16,8 +16,8 @@ class Cuadrado(FiguraGeometrica, Color):
     def perimetro(self):
         return 4 * self._ancho
 
-    # def __str__(self):
-    #     return f'Cuadrado: {self.__dict__.__str__()}'
+    def __str__(self):
+        return f'Cuadrado: {self.__dict__.__str__()}'
 
 if __name__ == '__main__':
     c1 = Cuadrado(lado=5, color='red')

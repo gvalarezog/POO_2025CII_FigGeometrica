@@ -1,4 +1,5 @@
 
+COLOR_DEFAULT = 'Amararillo'
 
 class Color:
     '''

@@ -1,7 +1,6 @@
-from abc import ABC
 
 
-class FiguraGeometrica(ABC):
+class FiguraGeometrica:
     '''
     Clase que crea objetos de tipo Figura geometrica
     '''
@@ -42,8 +41,8 @@ class FiguraGeometrica(ABC):
     def perimetro(self):
         pass
 
-    # def __str__(self):
-    #     return f"Figura Geometrica: {self.__dict__.__str__()}"
+    def __str__(self):
+        return f"Figura Geometrica: {self.__dict__.__str__()}"
 
 if __name__ == '__main__':
     fg1 = FiguraGeometrica(ancho=5, alto=6)
